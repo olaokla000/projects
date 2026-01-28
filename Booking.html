@@ -1,0 +1,268 @@
+
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>حجز موعد - طبيبكم الباب</title>
+    <meta name="description" content="احجز موعدك الطبي مع أفضل أطباء مدينة الباب">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/booking.css">
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+    <link rel="stylesheet" href="Booking.css">
+</head>
+
+<body>
+
+    <!-- ===== صفحة الحجز ===== -->
+    <main class="booking-page">
+        <div class="booking-container">
+            <!-- رأس الصفحة -->
+            <div class="booking-header">
+                <h1>
+                    <i class="fas fa-calendar-check"></i>
+                    احجز موعدك
+                </h1>
+                <p>لأن صحتك أولويتنا وفرنا لك حجز إلكتروني</p>
+            </div>
+
+            <!-- المحتوى الرئيسي -->
+            <div class="booking-content">
+
+                <!-- نموذج الحجز -->
+                <div class="booking-form-section">
+                    <h2>
+                        <i class="fas fa-file-alt"></i>
+                        نموذج حجز الموعد
+                    </h2>
+                    <form id="completeBookingForm">
+                        <!-- الخطوة 1: معلومات المريض -->
+                        <div class="form-step">
+                            <h3>
+                                <span class="step-number">1</span>
+                                معلومات المريض
+                            </h3>
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label for="fullName">
+                                        <i class="fas fa-user"></i>
+                                        الاسم الكامل
+                                    </label>
+                                    <input type="text" id="fullName" pattern="[A-Za-zأ-ي\s]+" placeholder="اكتب اسمك"
+                                        title="أدخل حروف فقط بدون أرقام أو رموز" required>
+                                </div><br>
+
+                                <div class="form-group">
+                                    <label for="age">
+                                        <i class="fas fa-birthday-cake"></i>
+                                        العمر
+                                    </label>
+                                    <input type="number" id="age" placeholder="أدخل عمرك" min="0" required>
+                                </div><br>
+
+                                <div class="form-group">
+                                    <label for="phoneNumber">
+                                        <i class="fas fa-phone"></i>
+                                        رقم الهاتف
+                                    </label>
+                                    <input type="tel" id="phoneNumber" placeholder="09xxxxxxxx" pattern="\d+"
+                                        title="الرجاء تأكد من إدخال الرقم صحيح" required>
+                                </div><br>
+
+                                <div class="form-group">
+                                    <label for="doctorName">
+                                        <i class="fas fa-user-doctor"></i>
+                                        اسم الطبيب
+                                    </label>
+                                    <input type="text" id="doctorName" placeholder="اكتب اسم الطبيب" required>
+                                </div><br>
+
+                                <div class="form-group">
+                                    <label><i class="fa-solid fa-stethoscope"></i>
+                                        اختر التخصص الطبي:
+                                    </label>
+                                    <select id="specialty" required>
+                                        <option value="">اختر</option>
+                                        <option>دكتور داخلية</option>
+                                        <option>دكتور هضمية</option>
+                                        <option>دكتور جلدية</option>
+                                        <option>دكتور عصبية</option>
+                                        <option>دكتور عظمية</option>
+                                        <option>دكتور عينية</option>
+                                        <option>دكتور أنف وإذن وحنجرة</option>
+                                        <option>دكتور أسنان</option>
+                                        <option>دكتور أطفال</option>
+                                        <option>دكتور بولية</option>
+                                        <option>دكتور قلبية</option>
+                                        <option>دكتور جراح</option>
+                                        <option>دكتور أمراض نفسية</option>
+                                        <option>دكتور أمراض صدرية</option>
+                                        <option>دكتورة نسائية</option>
+                                        <option>أخصائي تغذية</option>
+                                        <option>تمريض وتحليل </option>
+                                    </select>
+                                </div><br>
+                                <div class="form-group form-group-full">
+                                    <label for="notes">
+                                        <i class="fas fa-notes-medical"></i>
+                                        ملاحظات طبية (اختياري)
+                                    </label>
+                                    <textarea id="notes" rows="3"
+                                        placeholder="اكتب أي ملاحظات طبية تريد إعلام الطبيب بها..."></textarea>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- الخطوة 2: اختيار الموعد -->
+                        <div class="form-step">
+                            <h3>
+                                <span class="step-number">2</span>
+                                اختيار الموعد
+                            </h3>
+
+                            <div class="form-group">
+                                <label for="appointmentDate">
+                                    <i class="fas fa-calendar-day"></i> التاريخ
+                                </label>
+                                <input type="date" id="dateInput" required>
+                            </div><br>
+
+                            <div class="form-group">
+                                <label><i class="fas fa-clock"></i> الوقت
+                                </label>
+                                <input type="time" id="timeInput" required>
+                            </div>
+                            <!-- حالة الموعد -->
+                            <div id="statusMessage" class="status"></div>
+                        </div>
+
+
+                        <!-- الخطوة 3: طريقة التأكيد -->
+                        <div class="form-step">
+                            <h3>
+                                <span class="step-number">3</span>
+                                طريقة تأكيد الحجز
+                            </h3>
+
+                            <div class="confirmation-methods">
+                                <label class="method-option" for="confirmWhatsApp">
+                                    <i class="fab fa-whatsapp"></i>
+                                    <span>الواتساب</span>
+                                    <input type="hidden" id="confirmWhatsApp" name="confirmationMethod" value="whatsapp"
+                                        checked>
+                                    <small>سيتم إرسال التأكيد عبر الواتساب</small>
+                                </label>
+                                </label>
+                            </div>
+                        </div>
+
+
+
+                        <!-- أزرار -->
+                        <button type="submit" class="btn-book-now" id="confirmBtn">
+                            <i class="fas fa-check"></i> تأكيد الحجز
+                        </button>
+                        <button type="reset" class="btn-cancel" id="cancelBtn">
+                            <i class="fas fa-times"></i> إلغاء الحجز
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- العودة للرئيسية -->
+            <div class="back-to-home">
+                <a href="index.html">
+                    <i class="fas fa-arrow-right"></i>
+                    العودة للصفحة الرئيسية
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        /* مواعيد محجوزة (تجريبية)
+           لاحقًا يمكن ربطها بقاعدة بيانات*/
+        const bookedAppointments = [
+            { date: '2026-01-31', time: '10:30' },
+            // { date: '2026-01-25', time: '12:00' }
+        ];
+
+        const dateInput = document.getElementById('dateInput');
+        const timeInput = document.getElementById('timeInput');
+        const statusMessage = document.getElementById('statusMessage');
+        const confirmBtn = document.getElementById('confirmBtn');
+        const cancelBtn = document.getElementById('cancelBtn');
+
+        /* التحقق من توفر الموعد*/
+        function checkAvailability() {
+            const date = dateInput.value;
+            const time = timeInput.value;
+
+            if (!date || !time) return;
+
+            const isBooked = bookedAppointments.some(app =>
+                app.date === date && app.time === time
+            );
+
+            if (isBooked) {
+                statusMessage.textContent = '❌ هذا الموعد محجوز';
+                statusMessage.className = 'status unavailable';
+                confirmBtn.disabled = true;
+            } else {
+                statusMessage.textContent = '✅ الموعد متاح';
+                statusMessage.className = 'status available';
+                confirmBtn.disabled = false;
+            }
+        }
+
+        dateInput.addEventListener('change', checkAvailability);
+        timeInput.addEventListener('change', checkAvailability);
+
+        /* تأكيد الحجز*/
+
+        document.getElementById('completeBookingForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            // تجميع بيانات الحجز
+            const bookingData = {
+                bookingId: 'BK-' + Math.floor(Math.random() * 100000),
+                doctor: document.getElementById('doctorName').value,
+                patientName: document.getElementById('fullName').value,
+                patientPhone: document.getElementById('phoneNumber').value,
+                specialty: document.getElementById('specialty').value,
+                appointmentDate: document.getElementById('dateInput').value,
+                appointmentTime: document.getElementById('timeInput').value,
+                confirmationMethod: 'whatsapp',
+                price: '--- ل.س',
+                notes: document.getElementById('notes').value
+            };
+
+            // حفظ البيانات
+            localStorage.setItem('bookingData', JSON.stringify(bookingData));
+
+            // الانتقال لصفحة تأكيد الحجز
+            window.location.href = 'verification.html';
+        });
+
+        /* إلغاء الحجز*/
+        cancelBtn.addEventListener('click', () => {
+            cancelBtn.classList.add('danger');
+            cancelBtn.textContent = '✖ تم الإلغاء';
+        });
+    </script>
+</body>
+
+</html>
